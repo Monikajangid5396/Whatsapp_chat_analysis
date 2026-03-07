@@ -4,4 +4,7 @@ matplotlib
 seaborn
 emoji
 wordcloud
-scikit-learn
+urlextract
+numpy
+nltk
+sklearn
